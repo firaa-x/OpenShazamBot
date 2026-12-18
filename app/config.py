@@ -6,7 +6,7 @@ import json
 load_dotenv()
 
 class Config:
-    DATABASE_URL = os.getenv("DATABASE_URL")
+    DATABASE_URL = os.getenv("DATABASE_URL", "sqlite+aiosqlite:///bot.db")
     SECRET = os.getenv("SECRET")
     TOKEN = os.getenv("TOKEN")
 
@@ -30,7 +30,7 @@ class Config:
     COOKIES_PATH = None
     
     # Telegram Admin User ID (for bot management)
-    ADMIN = 1000000  # Replace with actual admin ID
+    ADMIN = int(os.getenv("ADMIN", "0"))  # Your Telegram user ID (set ADMIN env variable)
 
     # Load default bot response texts from JSON
     with open(os.path.join("app", "data", "default_texts.json")) as f:
