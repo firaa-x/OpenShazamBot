@@ -12,7 +12,7 @@
     <img src="https://img.shields.io/badge/Aiogram-3.x-00A9FF?style=flat&logo=telegram&logoColor=white" alt="Aiogram"/>
     <img src="https://img.shields.io/badge/SQLAlchemy-ORM-443E36?style=flat&logo=python&logoColor=white" alt="SQLAlchemy"/>
     <img src="https://img.shields.io/badge/PostgreSQL-12-336791?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-    <img src="https://img.shields.io/github/license/firaa-x/openshazambot?style=flat&logo=github&logoColor=white" alt="License"/>
+    <img src="https://img.shields.io/github/license/firaa-x/firaa-music-bot?style=flat&logo=github&logoColor=white" alt="License"/>
 </div>
 
 ## 🖼 Demo
@@ -46,8 +46,8 @@ Want to self-host this bot? Follow these steps:
 
 ```sh
 # Clone the repository  
-git clone https://github.com/firaa-x/OpenShazamBot.git  
-cd OpenShazamBot  
+git clone https://github.com/firaa-x/firaa-music-bot.git  
+cd firaa-music-bot  
 
 # Create a virtual environment (recommended)  
 python -m venv venv  
@@ -313,7 +313,7 @@ For any questions, suggestions, or contributions, feel free to reach out:
 - **Telegram Bot:** [@firaa_x_bot](https://t.me/firaa_x_bot)
 
 
-- **GitHub Issues:** [Open an Issue](https://github.com/firaa-x/OpenShazamBot/issues)
+- **GitHub Issues:** [Open an Issue](https://github.com/firaa-x/firaa-music-bot/issues)
 
 
 
