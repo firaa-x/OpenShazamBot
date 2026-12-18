@@ -1,4 +1,4 @@
-# 🎧 Open Shazam Bot (Ena Finder)
+# 🎧 Firaa Music Bot
 <div align="center">
     <img style="border-radius: 20px" src="https://i.ibb.co/gMD6XG54/Frame-69.jpg" alt="pic"/>
 </div>
@@ -12,7 +12,7 @@
     <img src="https://img.shields.io/badge/Aiogram-3.x-00A9FF?style=flat&logo=telegram&logoColor=white" alt="Aiogram"/>
     <img src="https://img.shields.io/badge/SQLAlchemy-ORM-443E36?style=flat&logo=python&logoColor=white" alt="SQLAlchemy"/>
     <img src="https://img.shields.io/badge/PostgreSQL-12-336791?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-    <img src="https://img.shields.io/github/license/enalite/openshazambot?style=flat&logo=github&logoColor=white" alt="License"/>
+    <img src="https://img.shields.io/github/license/firaa-x/openshazambot?style=flat&logo=github&logoColor=white" alt="License"/>
 </div>
 
 ## 🖼 Demo
@@ -20,7 +20,7 @@ Here’s how the bot works in action:
 
 ![Demo](https://i.ibb.co/XrGM2rx8/ezgif-3fd2ccf6c81ab2.gif)
 
-> **Try it now!** 👉 [t.me/EnaFinderBot](https://t.me/enafinderbot)  
+> **Try it now!** 👉 [t.me/firaa_x_bot](https://t.me/firaa_x_bot)  
 
 ---
 
@@ -46,7 +46,7 @@ Want to self-host this bot? Follow these steps:
 
 ```sh
 # Clone the repository  
-git clone https://github.com/Enalite/OpenShazamBot.git  
+git clone https://github.com/firaa-x/OpenShazamBot.git  
 cd OpenShazamBot  
 
 # Create a virtual environment (recommended)  
@@ -310,11 +310,10 @@ For any questions, suggestions, or contributions, feel free to reach out:
 
 
 
-- **Telegram Channel:** [@Enalite](https://t.me/enalite)
+- **Telegram Bot:** [@firaa_x_bot](https://t.me/firaa_x_bot)
 
-- **Telegram Account:** [@EnaliteLD](https://t.me/enaliteld)
 
-- **GitHub Issues:** [Open an Issue](https://github.com/yourusername/music-recognition-bot/issues)
+- **GitHub Issues:** [Open an Issue](https://github.com/firaa-x/OpenShazamBot/issues)
 
 
 

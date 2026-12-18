@@ -2,7 +2,7 @@
     "en": {
         "welcome": "💎✨ Hey there! Looking for a song? I'm here to help! 🎶\n\n\n🔍 **Search in seconds:** Just send me a **song title**, **artist name**, or even a **few lyrics**!\n\n🎧 **Got a sound?** Send me a **voice message, audio, or video**, and I'll find the track for you! \n\n📲 **Link it!** Share a link from **Instagram, TikTok, YouTube**, or any social platform (We support over 1500 websites) & I’ll track it down! \n\n🎶 **Streaming?** Drop a **Spotify, Apple Music, SoundCloud**, or any music streaming link, and I’ll get the song for you!\n\n\n✨ No more searching—just **send & enjoy!** 🚀💖",
         "chat_welcome": "💎✨ Hey there! I just landed in your group, ready to spark your music vibe!\n\nI can instantly find any track—just send me a song title, some lyrics, or even a media clip. Use the commands below to get started:\n\n• **//** or **/search**: Prefix your message with these to search by title, lyrics, media (reply **//** or **/search** to the media), or a link (Instagram, TikTok, YouTube, Spotify, and more).\n\n• **/admin**: Exclusive command for chat admins to manage settings.\n\nLet’s set the mood and keep the tunes flowing! 🎶🔥",
-        "powered": "🚀 Powered by @EnaLite",
+        "powered": "🚀 Powered by @firaa_x_bot",
         "inline_search": "🔍 Quick Search",
         "add_group": "➕ Add to Group",
         "not_found": "❌ No matches found.",
@@ -59,7 +59,7 @@
     "ru": {
         "welcome": "💎✨ Привет! Ищешь песню? Я помогу! 🎶\n\n\n🔍 **Поиск за секунды:** Просто отправь мне **название песни**, **имя исполнителя** или даже **несколько строк из текста**!\n\n🎧 **Есть звук?** Отправь мне **голосовуху, аудио или видео**, и я найду этот трек!\n\n📲 **Ссылка?** Поделись ссылкой из **Instagram, TikTok, YouTube** или любой другой соцсети (поддерживаю больше 1500 сайтов), и я найду песню!\n\n🎶 **Стриминг?** Просто отправь ссылку с **Spotify, Apple Music, SoundCloud** или другого стриминга, и я найду трек!\n\n✨ Всё просто — **отправляй и наслаждайся!** 🚀💖",
         "chat_welcome": "💎✨ Привет! Я только что присоединился к вашей группе, готов развлекать вас музыкой!\n\nЯ найду любую песню за секунды — просто отправьте название, строчку из текста или медиафайл. Вот команды, с которых можно начать:\n\n• **//** или **/search**: Начни с этих команд, чтобы искать по названию, тексту, медиа (отправь **//** или **/search** на медиафайл) или ссылке (Instagram, TikTok, YouTube, Spotify и другие).\n\n• **/admin**: Команда для администраторов, чтобы настроить бота.\n\nПогнали, создадим крутой музыкальный вайб! 🎶🔥",
-        "powered": "🚀 Работает на @EnaLite",
+        "powered": "🚀 Работает на @firaa_x_bot",
         "inline_search": "🔍 Быстрый поиск",
         "add_group": "➕ Добавить в группу",
         "not_found": "❌ Ничего не найдено.",
@@ -116,7 +116,7 @@
     "uk": {
         "welcome": "💎✨ Привіт! Шукаєш пісню? Я готовий допомогти! 🎶\n\n\n🔍 **Шукай за кілька секунд:** Просто надішли мені **назву пісні**, **ім'я артиста** або навіть **рядок з тексту**!\n\n🎧 **Є звук?** Надішли мені **голосове повідомлення, аудіо або відео**, і я знайду цей трек!\n\n📲 **Лінк?** Поділись лінком з **Instagram, TikTok, YouTube** або іншої соціальної мережі (підтримуємо більше 1500 сайтів), і я знайду пісню!\n\n🎶 **Стримінг?** Надішли лінк з **Spotify, Apple Music, SoundCloud** або іншої платформи, і я знайду трек для тебе!\n\n\n✨ Більше не треба шукати — просто **відправляй і насолоджуйся!** 🚀💖",
         "chat_welcome": "💎✨ Привіт! Я щойно приєднався до вашої групи, готовий створити круту атмосферу для музичних хвиль!\n\nЯ можу миттєво знайти будь-яку пісню — просто надішли назву, рядок з тексту чи медіафайл. Використовуй команди, що нижче:\n\n• **//** або **/search**: Напиши це перед повідомленням, щоб знайти пісню за назвою, текстом, медіа (відповідай на медіа з **//** або **/search**), або лінком (Instagram, TikTok, YouTube, Spotify і інші).\n\n• **/admin**: Команда для адміністраторів чату, щоб керувати налаштуваннями.\n\nДавайте створимо настрій і насолоджуймося музикою! 🎶🔥",
-        "powered": "🚀 Працює на @EnaLite",
+        "powered": "🚀 Працює на @firaa_x_bot",
         "inline_search": "🔍 Швидкий пошук",
         "add_group": "➕ Додати в групу",
         "not_found": "❌ Нічого не знайдено.",
@@ -173,7 +173,7 @@
     "es": {
         "welcome": "💎✨ ¡Hola! ¿Estás buscando una canción? ¡Estoy aquí para ayudarte! 🎶\n\n\n🔍 **Búsqueda en segundos:** Solo envíame el **nombre de la canción**, **nombre del artista**, o incluso **algunas letras**!\n\n🎧 **¿Tienes sonido?** Mándame un **mensaje de voz, audio o video**, y yo me encargaré de encontrar la canción para ti!\n\n📲 **¿Tienes un enlace?** Comparte el enlace de **Instagram, TikTok, YouTube**, o cualquier red social (¡soporto más de 1500 sitios!) y lo buscaré por ti!\n\n🎶 **¿Usas streaming?** Envíame un enlace de **Spotify, Apple Music, SoundCloud** o cualquier otra plataforma, ¡y lo encontraré para ti!\n\n\n✨ ¡Olvídate de buscar más, solo **envía y disfruta**! 🚀💖",
         "chat_welcome": "💎✨ ¡Hola! Acabo de unirme a tu grupo, ¡y estoy listo para poner el ambiente musical!\n\nPuedo encontrar cualquier canción al instante, solo envíame el título, algunas letras o incluso un clip de audio o video. Usa estos comandos para empezar:\n\n• **//** o **/search**: Pon estos comandos antes de tu mensaje para buscar por título, letras, medios (responde a medios con **//** o **/search**), o un enlace (Instagram, TikTok, YouTube, Spotify y más).\n\n• **/admin**: Comando solo para administradores del grupo, para gestionar la configuración.\n\n¡Vamos a crear la atmósfera y disfrutar de la música! 🎶🔥",
-        "powered": "🚀 Potenciado por @EnaLite",
+        "powered": "🚀 Potenciado por @firaa_x_bot",
         "inline_search": "🔍 Búsqueda rápida",
         "add_group": "➕ Agregar al grupo",
         "not_found": "❌ No encontré nada que coincida.",
@@ -230,7 +230,7 @@
     "uz": {
         "welcome": "💎✨ Salom! Qo'shiq izlayapsizmi? Yordam bera olishim mumkin! 🎶\n\n\n🔍 **Bir necha sekundda qidirish:** Menga **qo'shiq nomi**, **ijrochi ismi**, yoki hatto **bir nechta so'z** yuboring!\n\n🎧 **Ovoz bor?** **Voz xabar, audio yoki video** yuboring, men sizga trackni topib beraman!\n\n📲 **Havola bormi?** **Instagram, TikTok, YouTube** yoki boshqa ijtimoiy tarmoqdan havola yuboring (1500dan ortiq saytlarni qo'llab-quvvatlaymiz) va men topib beraman!\n\n🎶 **Striming?** **Spotify, Apple Music, SoundCloud** yoki boshqa striming havolasini yuboring, men qo'shiqni topib beraman!\n\n\n✨ Endi izlashni tashlab, **yuboring va zavqlaning!** 🚀💖",
         "chat_welcome": "💎✨ Salom! Men guruhingizga qo'shildim, musiqa kayfiyatini yaratishga tayyorman!\n\nHar qanday qo'shiqni tezda topib bera olishim mumkin — faqat qo'shiq nomini, bir nechta satrni yoki media yuboring. Quyidagi komandalar yordamida boshlashingiz mumkin:\n\n• **//** yoki **/search**: Bu so'zlar bilan qo'shiq nomi, matn, media (media faylga **//** yoki **/search** javob bering), yoki havolalar (Instagram, TikTok, YouTube, Spotify va boshqalar) orqali qidirish.\n\n• **/admin**: Guruh adminlari uchun maxsus komandalar, sozlamalarni boshqarish.\n\nKayfiyatni boshlaymiz va musiqa oqimini davom ettiramiz! 🎶🔥",
-        "powered": "🚀 @EnaLite tomonidan ishlaydi",
+        "powered": "🚀 @firaa_x_bot tomonidan ishlaydi",
         "inline_search": "🔍 Tezkor qidirish",
         "add_group": "➕ Guruhga qo'shish",
         "not_found": "❌ Hech qanday moslik topilmadi.",
@@ -287,7 +287,7 @@
     "pt": {
         "welcome": "💎✨ E aí! Tá procurando uma música? Tô aqui pra te ajudar! 🎶\n\n\n🔍 **Pesquisa rapidinho:** Manda o **título da música**, **nome do artista** ou até **alguns versos**!\n\n🎧 **Tem áudio?** Manda uma **mensagem de voz, áudio ou vídeo**, e eu vou achar a música pra você!\n\n📲 **Link?** Manda o link de **Instagram, TikTok, YouTube** ou qualquer outra rede social (suporto mais de 1500 sites), e eu encontro a música!\n\n🎶 **Tá streamando?** Manda o link do **Spotify, Apple Music, SoundCloud** ou qualquer plataforma de streaming, e eu te ajudo a achar a música!\n\n\n✨ Não precisa mais procurar — é só **enviar e curtir!** 🚀💖",
         "chat_welcome": "💎✨ E aí! Acabei de chegar no seu grupo, pronto pra levantar o clima musical!\n\nPosso achar qualquer música na hora — só manda o título da música, alguns versos ou até um clipe de mídia. Usa os comandos aqui embaixo pra começar:\n\n• **//** ou **/search**: Coloca isso antes da mensagem pra procurar por título, letra, mídia (responde **//** ou **/search** na mídia), ou um link (Instagram, TikTok, YouTube, Spotify e mais).\n\n• **/admin**: Comando exclusivo pros admins do grupo, pra gerenciar as configurações.\n\nBora agitar o ambiente e fazer a música rolar! 🎶🔥",
-        "powered": "🚀 Potencializado por @EnaLite",
+        "powered": "🚀 Potencializado por @firaa_x_bot",
         "inline_search": "🔍 Pesquisa rápida",
         "add_group": "➕ Adicionar ao grupo",
         "not_found": "❌ Nada encontrado.",
@@ -344,7 +344,7 @@
     "de": {
         "welcome": "💎✨ Hey! Suchst du gerade ein Lied? Ich bin hier, um dir zu helfen! 🎶\n\n\n🔍 **In wenigen Sekunden finden:** Schick mir einfach den **Songtitel**, den **Künstlernamen** oder sogar **ein paar Textzeilen**!\n\n🎧 **Hast du 'nen Sound?** Schick mir eine **Sprachnachricht, Audiodatei oder Video**, und ich finde den Track für dich! \n\n📲 **Teile einen Link!** Schick mir einen Link von **Instagram, TikTok, YouTube** oder einer anderen Social-Media-Plattform (wir unterstützen über 1500 Webseiten), und ich finde das Lied für dich! \n\n🎶 **Streaming?** Teile einen **Spotify, Apple Music, SoundCloud** oder einen anderen Musik-Streaming-Link, und ich hole das Lied für dich!\n\n\n✨ Kein Suchen mehr – einfach **schicken und genießen!** 🚀💖",
         "chat_welcome": "💎✨ Hey! Ich bin gerade in deiner Gruppe angekommen und bereit, für die richtige Musikstimmung zu sorgen!\n\nIch kann sofort jedes Lied finden – schick mir einfach den Titel, ein paar Textzeilen oder sogar einen Medienclip. Nutze die folgenden Befehle, um loszulegen:\n\n• **//** oder **/search**: Schick mir diese Befehle zusammen mit deinem Text, um nach Titel, Text, Medien (antworten mit **//** oder **/search** auf das Medium) oder einem Link (Instagram, TikTok, YouTube, Spotify und mehr) zu suchen.\n\n• **/admin**: Ein spezieller Befehl für Admins, um die Einstellungen zu verwalten.\n\nLass uns die Stimmung setzen und die Musik laufen lassen! 🎶🔥",
-        "powered": "🚀 Powered by @EnaLite",
+        "powered": "🚀 Powered by @firaa_x_bot",
         "inline_search": "🔍 Schnellsuche",
         "add_group": "➕ Zur Gruppe hinzufügen",
         "not_found": "❌ Keine Übereinstimmungen gefunden.",
@@ -401,7 +401,7 @@
     "it": {
         "welcome": "💎✨ Ehi! Stai cercando una canzone? Sono qui per darti una mano! 🎶\n\n\n🔍 **Trova in pochi secondi:** Inviami il **titolo della canzone**, il **nome dell'artista**, o anche **alcune parole del testo**!\n\n🎧 **Hai un suono?** Mandami un **messaggio vocale, audio o video**, e troverò il brano per te!\n\n📲 **Hai un link?** Mandami un link da **Instagram, TikTok, YouTube**, o qualsiasi social (supportiamo più di 1500 siti) e lo trovo subito!\n\n🎶 **In streaming?** Mandami un link da **Spotify, Apple Music, SoundCloud**, o qualsiasi altra piattaforma di streaming, e troverò il brano!\n\n✨ Basta cercare—**manda e goditi!** 🚀💖",
         "chat_welcome": "💎✨ Ciao! Sono appena arrivato nel gruppo, pronto a portare un po' di musica!\n\nPosso trovare qualsiasi canzone al volo—mandami il titolo, qualche parola del testo o anche un file multimediale. Usa i comandi qui sotto per iniziare:\n\n• **//** o **/search**: Inizia il messaggio con questi per cercare per titolo, testo, media (rispondi con **//** o **/search** al media), o link (Instagram, TikTok, YouTube, Spotify e altro).\n\n• **/admin**: Comando esclusivo per gli admin del gruppo per gestire le impostazioni.\n\nFacciamo partire la musica e creiamo l'atmosfera! 🎶🔥",
-        "powered": "🚀 Gestito da @EnaLite",
+        "powered": "🚀 Gestito da @firaa_x_bot",
         "inline_search": "🔍 Cerca velocemente",
         "add_group": "➕ Aggiungi al gruppo",
         "not_found": "❌ Nessuna corrispondenza trovata.",
@@ -458,7 +458,7 @@
     "fr": {
         "welcome": "💎✨ Salut! Tu cherches une chanson? Je suis là pour t'aider! 🎶\n\n\n🔍 **Recherche en quelques secondes** : Envoie-moi simplement le **titre de la chanson**, le **nom de l'artiste**, ou même quelques **paroles**!\n\n🎧 **Tu as un son?** Envoie-moi un **message vocal, un audio ou une vidéo**, et je retrouverai le morceau pour toi!\n\n📲 **Envoie un lien!** Partage-moi un lien de **Instagram, TikTok, YouTube**, ou de n'importe quelle plateforme sociale (je supporte plus de 1500 sites) et je te trouve ça!\n\n🎶 **Streaming?** Envoie-moi un lien **Spotify, Apple Music, SoundCloud**, ou tout autre service de streaming, et je vais te trouver la chanson!\n\n✨ **Fini les recherches**, il suffit de **l'envoyer et profiter!** 🚀💖",
         "chat_welcome": "💎✨ Salut! Je viens d'arriver dans ton groupe, prêt à ambiancer l'endroit!\n\nJe peux retrouver n'importe quel morceau en un clin d'œil — envoie-moi juste un titre, quelques paroles ou un fichier média. Utilise les commandes ci-dessous pour commencer:\n\n• **//** ou **/search** : Commence ton message avec ces commandes pour rechercher par titre, paroles, média (réponds avec **//** ou **/search** sur le média), ou un lien (Instagram, TikTok, YouTube, Spotify, etc.).\n\n• **/admin** : Commande spéciale pour les admins du groupe pour gérer les réglages.\n\nAllons-y, mettons l'ambiance et laissons la musique faire le reste! 🎶🔥",
-        "powered": "🚀 Propulsé par @EnaLite",
+        "powered": "🚀 Propulsé par @firaa_x_bot",
         "inline_search": "🔍 Recherche rapide",
         "add_group": "➕ Ajouter au groupe",
         "not_found": "❌ Aucune correspondance trouvée.",
@@ -515,7 +515,7 @@
     "tr": {
         "welcome": "💎✨ Merhaba! Şarkı mı arıyorsun? Yardımcı olmaya hazırım! 🎶\n\n\n🔍 **Saniyeler içinde arama yap:** Sadece **şarkı ismi**, **sanatçı adı** veya **birkaç şarkı sözü** gönder!\n\n🎧 **Ses kaydın var mı?** Bir **sesli mesaj, ses kaydı veya video** gönder, hemen şarkıyı bulayım! \n\n📲 **Bağlantı gönder!** **Instagram, TikTok, YouTube** ya da başka bir sosyal medya bağlantısı gönder (1500'den fazla siteyi destekliyoruz) ve ben hemen bulurum! \n\n🎶 **Müzik mi dinliyorsun?** **Spotify, Apple Music, SoundCloud** gibi müzik servislerinden bir bağlantı gönder, şarkıyı bulup hemen gönderirim!\n\n\n✨ Artık arama yapmana gerek yok — **gönder, rahatla ve keyfini çıkar!** 🚀💖",
         "chat_welcome": "💎✨ Merhaba! Grubunuza yeni geldim ve müzikle ortamı ısıtmaya hazırım!\n\nHerhangi bir şarkıyı hemen bulabilirim — sadece şarkı ismi, sözler ya da bir medya dosyası gönder. Başlamak için aşağıdaki komutları kullanabilirsin:\n\n• **//** ya da **/search**: Bu komutlarla şarkı adı, sözler, medya (medyaya **//** veya **/search** ile yanıt ver) ya da bağlantı (Instagram, TikTok, YouTube, Spotify ve daha fazlası) ile arama yapabilirsin.\n\n• **/admin**: Yalnızca grup yöneticilerinin kullanabileceği özel komut.\n\nHadi şimdi müziği açalım ve atmosferi canlı tutalım! 🎶🔥",
-        "powered": "🚀 @EnaLite tarafından destekleniyor",
+        "powered": "🚀 @firaa_x_bot tarafından destekleniyor",
         "inline_search": "🔍 Hızlı Arama",
         "add_group": "➕ Gruba Ekle",
         "not_found": "❌ Eşleşen bir şey bulamadım.",
@@ -572,7 +572,7 @@
     "he": {
         "welcome": "💎✨ היי! מחפש שיר? אני כאן לעזור! 🎶\n\n\n🔍 **חפש בשניות:** פשוט שלח לי **שם שיר**, **שם אמן**, או אפילו **מילים משיר**!\n\n🎧 **יש לך סאונד?** שלח לי **הודעת קול, אודיו או וידאו**, ואני אמצא את השיר בשבילך!\n\n📲 **קישור?** שתף קישור מ-**Instagram, TikTok, YouTube**, או כל פלטפורמת מדיה חברתית אחרת (תומכים ביותר מ-1500 אתרים), ואני אמצא את השיר!\n\n🎶 **סטרימינג?** שלח קישור מ-**Spotify, Apple Music, SoundCloud**, או כל שירות סטרימינג אחר, ואני אמצא את השיר בשבילך!\n\n\n✨ אין צורך לחפש יותר — פשוט **שלח ותהנה!** 🚀💖",
         "chat_welcome": "💎✨ היי! אני רק הצטרפתי לקבוצה שלך, מוכן להחיות את האווירה המוזיקלית!\n\nאני יכול למצוא כל שיר מיידית — פשוט שלח שם שיר, מילים מתוך שיר, או אפילו מדיה. השתמש בפקודות למטה כדי להתחיל:\n\n• **//** או **/search**: התחל את ההודעה עם אחת מהפקודות האלה כדי לחפש לפי שם, מילים, מדיה (ענה עם **//** או **/search** על המדיה), או קישור (Instagram, TikTok, YouTube, Spotify ועוד).\n\n• **/admin**: פקודה ייחודית למנהלי הקבוצה לניהול ההגדרות.\n\nבוא ניצור אווירה ונשמור על המוזיקה זורמת! 🎶🔥",
-        "powered": "🚀 פועל על ידי @EnaLite",
+        "powered": "🚀 פועל על ידי @firaa_x_bot",
         "inline_search": "🔍 חיפוש מהיר",
         "add_group": "➕ הוסף לקבוצה",
         "not_found": "❌ לא נמצאו תוצאות.",
@@ -629,7 +629,7 @@
     "ar": {
         "welcome": "💎✨ أهلاً! بتدور على أغنية؟ أنا هنا عشان أساعدك! 🎶\n\n\n🔍 **ابحث في ثواني:** بس ابعت لي **اسم الأغنية**، **اسم الفنان**، أو حتى **بعض الكلمات من الأغنية**!\n\n🎧 **عندك صوت؟** ابعت لي **رسالة صوتية، مقطع صوتي، أو فيديو**، وأنا هلاقي لك الأغنية!\n\n📲 **رابط؟** ابعت لي رابط من **إنستغرام، تيك توك، يوتيوب** أو أي منصة تانية (ندعم أكتر من 1500 موقع)، وأنا هبحث عنها!\n\n🎶 **بث مباشر؟** ابعت لي رابط من **سبوتيفاي، آبل ميوزيك، ساوند كلاود** أو أي خدمة بث موسيقى، وأنا هلاقي الأغنية لك!\n\n\n✨ مفيش داعي للبحث تاني—بس **ابعت واستمتع!** 🚀💖",
         "chat_welcome": "💎✨ أهلاً! وصلت دلوقتي في مجموعتك، وأنا جاهز أضفي جو موسيقي مميز!\n\nمقدر أبحث لك عن أي أغنية على طول—ابعت لي اسم الأغنية، كلمات من الأغنية، أو حتى مقطع وسائط. استخدم الأوامر دي عشان تبدأ:\n\n• **//** أو **/search**: ابدأ رسالتك بالرموز دي للبحث حسب العنوان، الكلمات، الوسائط (رد على **//** أو **/search** بالوسائط)، أو رابط (إنستغرام، تيك توك، يوتيوب، سبوتيفاي وغيره).\n\n• **/admin**: أمر خاص للمسؤولين عشان يديروا الإعدادات.\n\nيلا نضبط الجو ونستمتع بالموسيقى! 🎶🔥",
-        "powered": "🚀 شغال بواسطة @EnaLite",
+        "powered": "🚀 شغال بواسطة @firaa_x_bot",
         "inline_search": "🔍 بحث سريع",
         "add_group": "➕ إضافة للمجموعة",
         "not_found": "❌ مفيش تطابق.",
@@ -686,7 +686,7 @@
     "fa": {
         "welcome": "💎✨ سلام! دنبال آهنگ می‌گردی؟ من اینجا هستم که کمک کنم! 🎶\n\n\n🔍 **چند ثانیه‌ای پیدا می‌کنم:** فقط اسم **آهنگ**، **نام خواننده** یا حتی چند **کلمه از متن** رو بفرست!\n\n🎧 **صدا داری؟** یه **پیام صوتی، فایل صوتی یا ویدیو** بفرست، من سریع آهنگ رو پیدا می‌کنم!\n\n📲 **لینک داری؟** یه لینک از **Instagram، TikTok، YouTube** یا هر شبکه اجتماعی دیگه بفرست (بیش از 1500 سایت رو پشتیبانی می‌کنم)، من برات پیدا می‌کنم!\n\n🎶 **استریمی؟** لینک **Spotify، Apple Music، SoundCloud** یا هر سرویس دیگه رو بفرست، من پیدا می‌کنم!\n\n\n✨ دیگه لازم نیست خودت دنبال آهنگ بگردی—فقط **بفرست و لذت ببر!** 🚀💖",
         "chat_welcome": "💎✨ سلام! من به گروه شما اومدم، آماده‌ام که جو موسیقی رو بچینم!\n\nمن می‌توانم هر آهنگی رو پیدا کنم—فقط اسم آهنگ، یه قسمت از متن، یا حتی یه فایل رسانه‌ای بفرستید. از دستورات زیر استفاده کن تا شروع کنیم:\n\n• **//** یا **/search**: با اینا می‌تونی هر چی رو که می‌خوای جستجو کنی—اسم آهنگ، متن، رسانه (جواب بده به **//** یا **/search** برای رسانه) یا لینک (Instagram، TikTok، YouTube، Spotify و بیشتر).\n\n• **/admin**: دستور مخصوص ادمین‌ها برای مدیریت تنظیمات گروه.\n\nبیا با هم حال و هوای موسیقی رو بسازیم! 🎶🔥",
-        "powered": "🚀 توسط @EnaLite پشتیبانی می‌شود",
+        "powered": "🚀 توسط @firaa_x_bot پشتیبانی می‌شود",
         "inline_search": "🔍 جستجوی سریع",
         "add_group": "➕ به گروه اضافه کن",
         "not_found": "❌ هیچ نتیجه‌ای پیدا نشد.",
@@ -743,7 +743,7 @@
     "zh": {
         "welcome": "💎✨ 嘿！正在找歌吗？我来帮你！🎶\n\n\n🔍 **几秒钟内就能搜到：** 只需发送 **歌名**、**艺术家**，或者 **几句歌词**！\n\n🎧 **有声音吗？** 发送 **语音消息、音频或视频**，我帮你找到这首歌！\n\n📲 **发个链接吧！** 无论是 **Instagram、TikTok、YouTube**，还是任何社交媒体的链接（支持1500多种网站），我都能帮你找到！\n\n🎶 **在流媒体上听吗？** 只需发送 **Spotify、Apple Music、SoundCloud** 或任何流媒体链接，我帮你搜到！\n\n\n✨ 不用再搜了——直接 **发我一条消息，享受吧！** 🚀💖",
         "chat_welcome": "💎✨ 嘿！我刚加入了你的群，准备为你带来音乐氛围！\n\n我可以马上帮你找到任何歌——只要发歌名、几句歌词，甚至是音频或视频。开始吧，使用下面的命令：\n\n• **//** 或 **/search**: 只要加在消息前，就能通过标题、歌词、媒体（回复 **//** 或 **/search** 给媒体）或链接（Instagram、TikTok、YouTube、Spotify 等）来搜索。\n\n• **/admin**: 仅限管理员使用，用来管理设置。\n\n让我们开始，尽情享受音乐吧！🎶🔥",
-        "powered": "🚀 由 @EnaLite 提供支持",
+        "powered": "🚀 由 @firaa_x_bot 提供支持",
         "inline_search": "🔍 快速搜索",
         "add_group": "➕ 加入群组",
         "not_found": "❌ 没有找到匹配的结果。",
@@ -800,7 +800,7 @@
     "id": {
         "welcome": "💎✨ Hai! Lagi cari lagu? Aku siap bantu! 🎶\n\n🔍 **Cari dalam hitungan detik:** Cukup kirim **judul lagu**, **nama artis**, atau bahkan **potongan lirik**!\n\n🎧 **Ada suara?** Kirim **pesan suara, audio, atau video**, dan aku bakal cari lagunya buat kamu!\n\n📲 **Punya link?** Kirim link dari **Instagram, TikTok, YouTube**, atau platform lain (aku dukung lebih dari 1500 situs!) & aku bakal nemuin lagunya!\n\n🎶 **Streaming?** Kirim link dari **Spotify, Apple Music, SoundCloud**, atau layanan streaming lainnya, dan aku bakal cari lagunya buat kamu!\n\n✨ Gak perlu ribet—cukup **kirim & nikmati!** 🚀💖",
         "chat_welcome": "💎✨ Hai! Aku baru aja gabung di grup ini, siap nemenin dengan musik favorit kalian!\n\nAku bisa nemuin lagu apapun—cukup kirim judul lagu, lirik, atau klip media. Gunakan perintah ini buat mulai:\n\n• **//** atau **/search**: Ketik ini di awal pesan buat cari berdasarkan judul, lirik, media (balas pesan media dengan **//** atau **/search**), atau link (Instagram, TikTok, YouTube, Spotify, dll.).\n\n• **/admin**: Perintah khusus buat admin grup untuk atur setelan bot.\n\nAyo bikin suasana makin seru & nikmati musiknya! 🎶🔥",
-        "powered": "🚀 Didukung oleh @EnaLite",
+        "powered": "🚀 Didukung oleh @firaa_x_bot",
         "inline_search": "🔍 Cari Cepat",
         "add_group": "➕ Tambahin ke Grup",
         "not_found": "❌ Gak ketemu nih.",
@@ -857,7 +857,7 @@
     "sv": {
         "welcome": "💎✨ Hej! Letar du efter en låt? Jag fixar det åt dig! 🎶\n\n\n🔍 **Sök supersnabbt:** Skicka bara **låttitel**, **artistnamn** eller till och med **några textrader**!\n\n🎧 **Har du ljud?** Skicka ett **röstmeddelande, ljudklipp eller video**, så hittar jag låten åt dig!\n\n📲 **Har du en länk?** Dela en länk från **Instagram, TikTok, YouTube** eller någon annan plattform (vi stödjer över 1500 sajter) så fixar jag det!\n\n🎶 **Streamar du?** Skicka en **Spotify-, Apple Music- eller SoundCloud-länk**, så hittar jag låten direkt!\n\n✨ Sluta leta – bara **skicka och njut!** 🚀💖",
         "chat_welcome": "💎✨ Tjena! Jag har precis joinat gruppen och är redo att höja musikstämningen! 🎶🔥\n\nJag kan hitta vilken låt som helst direkt – skicka bara låttitel, några textrader eller ett ljud-/videoklipp. Använd dessa kommandon för att komma igång:\n\n• **//** eller **/search**: Lägg till detta i ditt meddelande för att söka efter en låt via titel, text, media (svara med **//** eller **/search** på media), eller en länk (Instagram, TikTok, YouTube, Spotify m.m.).\n\n• **/admin**: För chattadmins att justera inställningar.\n\nLåt oss få igång musiken! 🎶🔥",
-        "powered": "🚀 Drivs av @EnaLite",
+        "powered": "🚀 Drivs av @firaa_x_bot",
         "inline_search": "🔍 Snabbsök",
         "add_group": "➕ Lägg till i grupp",
         "not_found": "❌ Hittade inget som matchar.",
@@ -914,7 +914,7 @@
     "ms": {
         "welcome": "💎✨ Hai! Tengah cari lagu? Saya boleh tolong! 🎶\n\n🔍 **Cari dalam beberapa saat:** Hantar saya **tajuk lagu**, **nama artis**, atau **beberapa lirik** je!\n\n🎧 **Ada bunyi?** Hantar **mesej suara, audio, atau video**, saya akan cari lagu tu untuk anda!\n\n📲 **Ada link?** Kongsi dari **Instagram, TikTok, YouTube**, atau mana-mana platform sosial (kami support lebih dari 1500 laman web), saya akan jejak lagu tu!\n\n🎶 **Guna streaming?** Hantar link dari **Spotify, Apple Music, SoundCloud**, atau platform lain, saya akan cari lagu tu untuk anda!\n\n✨ Tak perlu cari susah-susah lagi—**hantar je & nikmati!** 🚀💖",
         "chat_welcome": "💎✨ Hai geng! Saya baru masuk group ni, ready nak layan vibe muzik korang! 🎶🔥\n\nSaya boleh cari lagu dalam sekelip mata—hantar tajuk lagu, beberapa lirik, atau klip media. Guna arahan ni untuk mula:\n\n• **//** atau **/search**: Tambah ni dalam mesej untuk cari ikut tajuk, lirik, media (**reply // atau /search** pada media), atau link (Instagram, TikTok, YouTube, Spotify dan lain-lain).\n\n• **/admin**: Untuk admin group je, boleh guna ni untuk setting bot.\n\nJom setting vibe dan enjoy muzik! 🎶🔥",
-        "powered": "🚀 Dikuasakan oleh @EnaLite",
+        "powered": "🚀 Dikuasakan oleh @firaa_x_bot",
         "inline_search": "🔍 Cari Cepat",
         "add_group": "➕ Tambah ke Group",
         "not_found": "❌ Tak jumpa lagu.",
@@ -971,7 +971,7 @@
     "nl": {
         "welcome": "💎✨ Hé! Op zoek naar een nummer? Ik fix het voor je! 🎶\n\n🔍 **Supersnel zoeken:** Stuur gewoon de **titel**, **artiest**, of zelfs een paar **songteksten**!\n\n🎧 **Geluid bij de hand?** Stuur een **spraakbericht, audio of video**, en ik zoek het nummer erbij!\n\n📲 **Een link?** Gooi een link van **Instagram, TikTok, YouTube** of een andere site (ik support er meer dan 1500!) en ik vind het voor je!\n\n🎶 **Luister je via streaming?** Stuur een **Spotify, Apple Music of SoundCloud** link en ik fix het nummer voor je!\n\n✨ Niet meer zelf zoeken—**stuur en geniet!** 🚀💖",
         "chat_welcome": "💎✨ Hé daar! Ik ben net in jullie groep gejoind en klaar om de sfeer erin te brengen! 🔥\n\nIk kan meteen nummers vinden—stuur gewoon een titel, wat songteksten of een audioclip. Gebruik deze commando’s om te starten:\n\n• **//** of **/search**: Voeg dit toe aan je bericht om te zoeken op titel, tekst, media (antwoord met **//** of **/search** op een mediabestand), of een link (Instagram, TikTok, YouTube, Spotify en meer).\n\n• **/admin**: Alleen voor groepsbeheerders om instellingen te beheren.\n\nLaten we de muziek laten knallen! 🎶🔥",
-        "powered": "🚀 Aangedreven door @EnaLite",
+        "powered": "🚀 Aangedreven door @firaa_x_bot",
         "inline_search": "🔍 Snel zoeken",
         "add_group": "➕ Toevoegen aan groep",
         "not_found": "❌ Niks gevonden.",
@@ -1028,7 +1028,7 @@
     "hi": {
         "welcome": "💎✨ नमस्ते! 🎶 क्या आपको कोई गाना ढूंढना है? मैं आपकी मदद कर सकता हूँ!\n\n🔍 **सिर्फ कुछ सेकंड में खोजें:** मुझे **गाने का नाम**, **सिंगर का नाम**, या **थोड़े से लिरिक्स** भेजें!\n\n🎧 **कोई आवाज़ है?** बस मुझे **वॉइस मैसेज, ऑडियो या वीडियो** भेजें, और मैं गाना ढूंढ लूंगा!\n\n📲 **लिंक भेजें!** **Instagram, TikTok, YouTube** या किसी भी सोशल मीडिया का लिंक शेयर करें (हम 1500+ साइट्स को सपोर्ट करते हैं) और मैं उसे ढूंढ दूंगा!\n\n🎶 **स्ट्रीमिंग कर रहे हैं?** **Spotify, Apple Music, SoundCloud** से लिंक भेजें, और मैं आपको ट्रैक निकालकर दे दूंगा!\n\n✨ अब ज़्यादा खोजने की ज़रूरत नहीं—बस **भेजें और म्यूजिक एन्जॉय करें!** 🚀💖",
         "chat_welcome": "💎✨ अरे नमस्ते! मैं अभी-अभी आपके ग्रुप में आया हूँ और आपके म्यूजिक मूड को ऑन करने के लिए तैयार हूँ! 🎶\n\nमुझे कोई भी गाना ढूंढने में बस कुछ सेकंड लगते हैं! बस **गाने का नाम**, **कुछ लिरिक्स**, या **कोई मीडिया फाइल** भेजें और देखिए मैजिक! 🪄\n\n**कैसे ढूंढें?**\n• **//** या **/search** लिखें और टाइटल, लिरिक्स, मीडिया (मीडिया मैसेज पर **//** या **/search** का रिप्लाई करें), या लिंक से खोजें। (Instagram, TikTok, YouTube, Spotify भी सपोर्टेड हैं!)\n• **/admin**: ग्रुप के एडमिन्स के लिए स्पेशल कमांड्स।\n\nअब देरी कैसी? चलिए म्यूजिक ऑन करते हैं! 🎶🔥",
-        "powered": "🚀 @EnaLite द्वारा संचालित",
+        "powered": "🚀 @firaa_x_bot द्वारा संचालित",
         "inline_search": "🔍 फटाफट सर्च",
         "add_group": "➕ ग्रुप में जोड़ें",
         "not_found": "❌ कोई रिजल्ट नहीं मिला।",
@@ -1085,7 +1085,7 @@
     "ko": {
         "welcome": "💎✨ 안녕하세요! 🎶 노래 찾고 계세요? 제가 도와드릴게요!\n\n🔍 **몇 초 만에 검색:** **노래 제목**, **가수 이름**, 또는 **가사 일부**를 보내 주세요!\n\n🎧 **소리가 있나요?** **음성 메시지, 오디오, 영상**을 보내시면 노래를 찾아드릴게요!\n\n📲 **링크를 보내세요!** **Instagram, TikTok, YouTube** 등 1500개 이상의 사이트를 지원합니다! 링크를 보내면 바로 찾아드릴게요!\n\n🎶 **스트리밍 중이세요?** **Spotify, Apple Music, SoundCloud** 링크를 보내시면 바로 검색해 드릴게요!\n\n✨ 더 이상 헤매지 마세요—**그냥 보내고 즐기세요!** 🚀💖",
         "chat_welcome": "💎✨ 안녕하세요! 제가 방금 그룹에 들어왔어요. 분위기를 제대로 띄워볼까요? 🎶\n\n노래 제목, 가사 일부, 미디어 파일을 보내면 바로 찾아드릴게요! 시작하려면 아래 명령어를 사용하세요:\n\n• **//** 또는 **/search**를 입력한 후 제목, 가사, 미디어 파일(미디어 메시지에 **//** 또는 **/search**로 응답), 또는 링크(Instagram, TikTok, YouTube, Spotify 등)로 검색할 수 있어요.\n• **/admin**: 그룹 관리자 전용 설정 명령어입니다.\n\n그럼, 신나는 음악 타임 시작해볼까요? 🎶🔥",
-        "powered": "🚀 @EnaLite에서 제공",
+        "powered": "🚀 @firaa_x_bot에서 제공",
         "inline_search": "🔍 빠른 검색",
         "add_group": "➕ 그룹에 추가",
         "not_found": "❌ 검색 결과가 없습니다.",
