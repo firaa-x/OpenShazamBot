@@ -8,44 +8,13 @@ class Inlines:
     def lang(self):
         markup = InlineKeyboardMarkup(inline_keyboard=[
             [
-                InlineKeyboardButton(text="🇺🇸 English", callback_data="lang:en"),
-                InlineKeyboardButton(text="🇷🇺 Русский", callback_data="lang:ru")
+                InlineKeyboardButton(text="🇺🇸 English", callback_data="lang:en")
             ],
             [
-                InlineKeyboardButton(text="🇺🇦 Українська", callback_data="lang:uk"),
-                InlineKeyboardButton(text="🇪🇸 Español", callback_data="lang:es")
+                InlineKeyboardButton(text="🇪🇹 Afaan Oromoo", callback_data="lang:om")
             ],
             [
-                InlineKeyboardButton(text="🇺🇿 O‘zbekcha", callback_data="lang:uz"),
-                InlineKeyboardButton(text="🇧🇷 Português", callback_data="lang:pt")
-            ],
-            [
-                InlineKeyboardButton(text="🇩🇪 Deutsch", callback_data="lang:de"),
-                InlineKeyboardButton(text="🇮🇹 Italiano", callback_data="lang:it")
-            ],
-            [
-                InlineKeyboardButton(text="🇫🇷 Français", callback_data="lang:fr"),
-                InlineKeyboardButton(text="🇹🇷 Türkçe", callback_data="lang:tr")
-            ],
-            [
-                InlineKeyboardButton(text="🇮🇱 עברית", callback_data="lang:he"),
-                InlineKeyboardButton(text="🇸🇦 العربية", callback_data="lang:ar")
-            ],
-            [
-                InlineKeyboardButton(text="🇮🇷 فارسی", callback_data="lang:fa"),
-                InlineKeyboardButton(text="🇨🇳 中文", callback_data="lang:zh")
-            ],
-            [
-                InlineKeyboardButton(text="🇮🇩 Bahasa Indonesia", callback_data="lang:id"),
-                InlineKeyboardButton(text="🇸🇪 Svenska", callback_data="lang:sv")
-            ],
-            [
-                InlineKeyboardButton(text="🇲🇾 Bahasa Melayu", callback_data="lang:ms"),
-                InlineKeyboardButton(text="🇳🇱 Nederlands", callback_data="lang:nl")
-            ],
-            [
-                InlineKeyboardButton(text="🇮🇳 हिंदी", callback_data="lang:hi"),
-                InlineKeyboardButton(text="🇰🇷 한국어", callback_data="lang:ko")
+                InlineKeyboardButton(text="🇪🇹 አማርኛ", callback_data="lang:am")
             ]
         ])
         return markup

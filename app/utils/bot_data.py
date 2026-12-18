@@ -37,7 +37,7 @@ class BotTexts:
         return res
 
     def __getattr__(self, item) -> str:
-        res = config.DEFAULT_TEXTS.get(self.lang, {}).get(item, f"[{item} not found]")
+        res = config.DEFAULT_TEXTS.get(self.lang, config.DEFAULT_TEXTS["en"]).get(item, config.DEFAULT_TEXTS["en"].get(item, f"[{item} not found]"))
         return self.res_maker(res)
 
 
