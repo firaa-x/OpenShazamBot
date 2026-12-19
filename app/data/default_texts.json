@@ -2,7 +2,7 @@
     "en": {
         "welcome": "💎✨ Hey there! Looking for a song? I'm here to help! 🎶\n\n\n🔍 **Search in seconds:** Just send me a **song title**, **artist name**, or even a **few lyrics**!\n\n🎧 **Got a sound?** Send me a **voice message, audio, or video**, and I'll find the track for you! \n\n📲 **Link it!** Share a link from **Instagram, TikTok, YouTube**, or any social platform (We support over 1500 websites) & I’ll track it down! \n\n🎶 **Streaming?** Drop a **Spotify, Apple Music, SoundCloud**, or any music streaming link, and I’ll get the song for you!\n\n\n✨ No more searching—just **send & enjoy!** 🚀💖",
         "chat_welcome": "💎✨ Hey there! I just landed in your group, ready to spark your music vibe!\n\nI can instantly find any track—just send me a song title, some lyrics, or even a media clip. Use the commands below to get started:\n\n• **//** or **/search**: Prefix your message with these to search by title, lyrics, media (reply **//** or **/search** to the media), or a link (Instagram, TikTok, YouTube, Spotify, and more).\n\n• **/admin**: Exclusive command for chat admins to manage settings.\n\nLet’s set the mood and keep the tunes flowing! 🎶🔥",
-        "powered": "🚀 Powered by @firaa_x_bot",
+        "powered": "👨‍💻 Created by Firaol Heydar · @firaa_x_bot",
         "inline_search": "🔍 Quick Search",
         "add_group": "➕ Add to Group",
         "not_found": "❌ No matches found.",
@@ -59,7 +59,7 @@
     "om": {
         "welcome": "💎✨ Akkam! Sirba barbaaddaa? Si gargaaruuf as jira! 🎶\n\n\n🔍 **Yeroo muraasaan barbaadi:** **Mata-duree sirbaa**, **maqaa artist**, ykn **jecha sirbaa muraasa** naaf ergi!\n\n🎧 **Sagalee qabdaa?** **Ergaa sagalee, audio, ykn viidiyoo** naaf ergi, sirba sana siif argadha! \n\n📲 **Liinkii ergi!** Liinkii **Instagram, TikTok, YouTube**, ykn marsariitii hawaasaa kamiyyuu naaf ergi (marsariitota 1500 ol ni deeggarra) & ani siif argadha! \n\n🎶 **Streaming?** Liinkii **Spotify, Apple Music, SoundCloud**, ykn kan biroo naaf ergi, sirba sana siif argadha!\n\n\n✨ Barbaaduun hafeera, **ergi & itti gammadi!** 🚀💖",
         "chat_welcome": "💎✨ Akkam! Ani gareen keessanitti makamee jira, muuziqaa keessan bayeessuuf qophaa'eera!\n\nSirba kamiyyuu battalumatti argachuu nan danda'a. Mata-duree sirbaa, jecha muraasa, ykn media naaf ergaa. Ajajoota armaan gadii fayyadamaa:\n\n• **//** ykn **/search**: Ergaa keessan duraan kanneen kana barreessaa, mata-dureen, jechaan, mediaan (media sanaaf **//** ykn **/search** deebisaa), ykn liinkiidhaan (Instagram, TikTok, YouTube, Spotify fi kkf) barbaaduuf.\n\n• **/admin**: Ajaja admiinota garee qofaaf, qindaa'inoota bulchuuf.\n\nMuuziqaa itti fufinsaan dhageeffannaa! 🎶🔥",
-        "powered": "🚀 @firaa_x_bot irraa hojjata",
+        "powered": "👨‍💻 Kan hojjate: Firaol Heydar · @firaa_x_bot",
         "inline_search": "🔍 Barbaacha saffisaa",
         "add_group": "➕ Gareetti dabali",
         "not_found": "❌ Wanti argame hin jiru.",
@@ -116,7 +116,7 @@
     "am": {
         "welcome": "💎✨ ሰላም! ዘፈን እየፈለጉ ነው? ልረዳዎት ዝግጁ ነኝ! 🎶\n\n\n🔍 **በሰከንዶች ውስጥ ይፈልጉ:** **የዘፈን ርዕስ**፣ **የአርቲስት ስም**፣ ወይም **ጥቂት የዘፈን ግጥም** ብቻ ይላኩልኝ!\n\n🎧 **ድምፅ አለዎት?** **የድምፅ መልዕክት፣ ኦዲዮ፣ ወይም ቪዲዮ** ይላኩልኝ፣ ዘፈኑን አገኝልዎታለሁ! \n\n📲 **ሊንክ ይላኩ!** ከ**Instagram፣ TikTok፣ YouTube** ወይም ከማንኛውም ማህበራዊ ድረ-ገጽ ሊንክ ይላኩ (ከ1500 በላይ ድረ-ገጾችን እንደግፋለን) እኔም አገኝልዎታለሁ! \n\n🎶 **ስትሪሚንግ?** የ**Spotify፣ Apple Music፣ SoundCloud** ወይም ሌላ የሙዚቃ ሊንክ ይላኩ፣ ዘፈኑን አመጣልዎታለሁ!\n\n\n✨ መፈለግ ቀርቷል፣ **ብቻ ይላኩና ይደሰቱ!** 🚀💖",
         "chat_welcome": "💎✨ ሰላም! አሁን ወደ ቡድናችሁ ገብቻለሁ፣ የሙዚቃ ስሜታችሁን ለማሞቅ ዝግጁ ነኝ!\n\nማንኛውንም ዘፈን ወዲያውኑ ማግኘት እችላለሁ። የዘፈን ርዕስ፣ ጥቂት ግጥም ወይም ሚዲያ ይላኩልኝ። ለመጀመር ከታች ያሉትን ትዕዛዞች ይጠቀሙ፦\n\n• **//** ወይም **/search**: በርዕስ፣ በግጥም፣ በሚዲያ (ለሚዲያው በ **//** ወይም **/search** ምላሽ ይስጡ) ወይም በሊንክ (Instagram፣ TikTok፣ YouTube፣ Spotify እና ሌሎች) ለመፈለግ መልዕክትዎን በእነዚህ ይጀምሩ።\n\n• **/admin**: ቅንብሮችን ለማስተዳደር ለቡድን አስተዳዳሪዎች ብቻ የተዘጋጀ ትዕዛዝ።\n\nሙዚቃው ይቀጥል! 🎶🔥",
-        "powered": "🚀 በ @firaa_x_bot የሚሰራ",
+        "powered": "👨‍💻 የሠራው፦ Firaol Heydar · @firaa_x_bot",
         "inline_search": "🔍 ፈጣን ፍለጋ",
         "add_group": "➕ ወደ ቡድን ጨምር",
         "not_found": "❌ ምንም ውጤት አልተገኘም።",
