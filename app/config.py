@@ -28,6 +28,18 @@ class Config:
     
     # Path for storing session cookies (if needed)
     COOKIES_PATH = None
+    _cookies_b64 = os.getenv("YT_COOKIES_B64")
+    _cookies_raw = os.getenv("YT_COOKIES")
+    if _cookies_b64 or _cookies_raw:
+        try:
+            import base64
+            _text = base64.b64decode(_cookies_b64).decode("utf-8") if _cookies_b64 else _cookies_raw.replace("\\n", "\n")
+            COOKIES_PATH = "/tmp/yt_cookies.txt"
+            with open(COOKIES_PATH, "w") as _f:
+                _f.write(_text)
+        except Exception as _e:
+            print("Could not load YouTube cookies:", _e)
+            COOKIES_PATH = None
     
     # Telegram Admin User ID (for bot management)
     ADMIN = int(os.getenv("ADMIN", "0"))  # Your Telegram user ID (set ADMIN env variable)

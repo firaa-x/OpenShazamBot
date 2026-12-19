@@ -23,28 +23,19 @@ class YtDownload():
     async def download_audio_from_id(self, video_id):
         loop = asyncio.get_running_loop()
         ydl_opts = {
-            'format': 'bestaudio[ext=m4a]',
+            'format': 'bestaudio[ext=m4a]/bestaudio/best',
             'outtmpl': self.path,
             'no_warnings': True,
             'noplaylist': True,
-            'cookies': config.COOKIES_PATH,
+            'cookiefile': config.COOKIES_PATH,
             'ratelimit': 5_000_000,
-            'throttled_rate': 2_000_000,
             'concurrent_fragment_downloads': 5,
             'http_headers': {
                 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
-                'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
                 'Accept-Language': 'en-us,en;q=0.5',
-                'Sec-Fetch-Mode': 'navigate'
             },
-            'external_downloader': 'aria2c',
-            'external_downloader_args': ['-x', '8', '-s', '8', '-k', '1M'],
-            'geo_bypass': False,
             'noprogress': True,
             'nopart': True,
-            'skip_download': False,
-            'player_skip': ['web', 'ios', 'm3u8'],
-            'extractor_args': {'youtube': {'player_client': ['tv']}}
         }
 
         with yt_dlp.YoutubeDL(ydl_opts) as ydl:
@@ -65,7 +56,7 @@ class YtDownload():
     
     @staticmethod
     async def download_audio_from_url(url, path):
-        if not YtDownload.is_supported(url) or config.DOWNLOAD_URL_SIZE_IN_MG == 0:
+        if not YtDownload.is_supported(url) or config.DOWNLOAD_URL_SIZE_IN_MB == 0:
             return None
         
         loop = asyncio.get_running_loop()
@@ -75,7 +66,8 @@ class YtDownload():
             'quiet': True,
             'no_warnings': True,
             'noplaylist': True,
-            'max_filesize': config.DOWNLOAD_URL_SIZE_IN_MG * 1024 * 1024,
+            'cookiefile': config.COOKIES_PATH,
+            'max_filesize': config.DOWNLOAD_URL_SIZE_IN_MB * 1024 * 1024,
             'postprocessors': [{
                 'key': 'FFmpegExtractAudio',
                 'preferredcodec': 'm4a',
@@ -170,17 +162,19 @@ class Song:
     
     @staticmethod
     async def get_lyrics(song_id):
-        ytmusic = YTMusic()
-        
-        loop = asyncio.get_running_loop()
-        search_info = await loop.run_in_executor(None, ytmusic.get_watch_playlist, song_id)
-        if "lyrics" not in search_info:
+        try:
+            ytmusic = YTMusic()
+            
+            loop = asyncio.get_running_loop()
+            search_info = await loop.run_in_executor(None, ytmusic.get_watch_playlist, song_id)
+            if "lyrics" not in search_info:
+                return None
+            
+            if not search_info["lyrics"]:
+                return None
+            
+            result = await loop.run_in_executor(None, ytmusic.get_lyrics, search_info["lyrics"])
+            return result["lyrics"]
+        except Exception as e:
+            print("Lyrics error:", repr(e))
             return None
-        
-        if not search_info["lyrics"]:
-            return None
-        
-        result = await loop.run_in_executor(None, ytmusic.get_lyrics, search_info["lyrics"])
-        lyrics = result["lyrics"]
-        
-        return lyrics

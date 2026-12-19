@@ -1,4 +1,5 @@
 import hashlib
+import logging
 import os
 import re
 import secrets
@@ -303,9 +304,9 @@ class HandlersHelper:
         is_video = isinstance(media, Video) or isinstance(media, VideoNote)
         
         if is_video:
-            limit = config.DOWNLOAD_VIDEO_SIZE_IN_MG
+            limit = config.DOWNLOAD_VIDEO_SIZE_IN_MB
         else:
-            limit = config.DOWNLOAD_VOICE_SIZE_IN_MG
+            limit = config.DOWNLOAD_VOICE_SIZE_IN_MB
             
         if not limit:
             return await self.data.reply(self.bot_data.texts.not_supported)
@@ -477,22 +478,45 @@ class HandlersHelper:
             )
         
         keyboard = inlines.music_lyrics(song_id)
-        sent_msg = await self.data.message.answer_audio(
-            config.LOADING_SONG,
-            caption=self.bot_data.texts.song_loading,
-            reply_markup=keyboard
-        )
+        performer = ', '.join([artist['name'] for artist in song.artists])
         
-        file_path = await self.music_download(song)
+        sent_msg = None
+        try:
+            sent_msg = await self.data.message.answer_audio(
+                config.LOADING_SONG,
+                caption=self.bot_data.texts.song_loading,
+                reply_markup=keyboard
+            )
+        except Exception:
+            logging.exception("Could not send loading placeholder")
         
-        msg = await sent_msg.edit_media(
-            media=InputMediaAudio(
-                media=FSInputFile(file_path), caption=caption, title=song.title,
-                performer=', '.join([artist['name'] for artist in song.artists]),
-                thumbnail=URLInputFile(song.photo)
-            ),
-            reply_markup=keyboard
-        )
+        try:
+            file_path = await self.music_download(song)
+        except Exception:
+            logging.exception("Song download failed")
+            if sent_msg:
+                try:
+                    await sent_msg.delete()
+                except Exception:
+                    pass
+            return await self.data.message.answer(self.bot_data.texts.unable)
+        
+        if sent_msg:
+            msg = await sent_msg.edit_media(
+                media=InputMediaAudio(
+                    media=FSInputFile(file_path), caption=caption, title=song.title,
+                    performer=performer,
+                    thumbnail=URLInputFile(song.photo)
+                ),
+                reply_markup=keyboard
+            )
+        else:
+            msg = await self.data.message.answer_audio(
+                FSInputFile(file_path), caption=caption, title=song.title,
+                performer=performer,
+                thumbnail=URLInputFile(song.photo),
+                reply_markup=keyboard
+            )
         
         song.file_id = msg.audio.file_id
         await self.db.commit()

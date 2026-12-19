@@ -99,7 +99,12 @@ async def chosen_result_handler(result: ChosenInlineResult, bot: Bot, db: AsyncS
         reply_markup=inlines.music_lyrics(None, only_switch=True)
     )
     
-    file_path = await HandlersHelper.music_download(song)
+    try:
+        file_path = await HandlersHelper.music_download(song)
+    except Exception as e:
+        print("Inline song download failed:", repr(e))
+        await bot.send_message(result.from_user.id, bot_data.texts.unable)
+        return
     
     # Because Aiogram dose not support input file for inline_message
     message = await bot.send_audio(

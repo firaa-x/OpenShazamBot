@@ -3,9 +3,9 @@ aiogram==3.19.0
 SQLAlchemy==2.0.40
 shazamio==0.8.0
 ffmpeg-python==0.2.0
-yt-dlp==2025.3.27
+yt-dlp[default]
 eyed3==0.9.7
-ytmusicapi==1.10.2
+ytmusicapi
 httpx[http2]==0.28.1
 python-dotenv==1.1.0
 aiosqlite==0.21.0

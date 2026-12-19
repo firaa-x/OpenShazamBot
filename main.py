@@ -3,6 +3,7 @@ import argparse
 from aiohttp import web
 from aiogram.webhook.aiohttp_server import SimpleRequestHandler, setup_application
 
+from aiogram.types import BotCommand, BotCommandScopeChat
 from app.handlers import register_bot_routes
 from app.core.bot import bot
 from app.core.dispatcher import dp
@@ -52,6 +53,20 @@ async def main(mode: str, port: int = 8000):
         await conn.run_sync(Base.metadata.create_all)
     
     bot_info = await bot.get_me()
+    
+    try:
+        commands = [
+            BotCommand(command="start", description="Start the bot"),
+            BotCommand(command="lang", description="Language / Afaan / ቋንቋ"),
+        ]
+        await bot.set_my_commands(commands)
+        if config.ADMIN:
+            await bot.set_my_commands(
+                commands + [BotCommand(command="admin", description="Admin menu")],
+                scope=BotCommandScopeChat(chat_id=config.ADMIN)
+            )
+    except Exception as e:
+        print("Could not set command menu:", repr(e))
     
     if mode == "polling":
         await start_polling(bot_info)
