@@ -1,4 +1,5 @@
 import json
+import logging
 import tempfile
 import time
 import ffmpeg
@@ -38,10 +39,38 @@ class YtDownload():
             'nopart': True,
         }
 
-        with yt_dlp.YoutubeDL(ydl_opts) as ydl:
-            video_url = f'https://www.youtube.com/watch?v={video_id}'
-            download_func = partial(ydl.download, [video_url])
+        try:
+            with yt_dlp.YoutubeDL(ydl_opts) as ydl:
+                video_url = f'https://www.youtube.com/watch?v={video_id}'
+                download_func = partial(ydl.download, [video_url])
+                await loop.run_in_executor(None, download_func)
+            return
+        except Exception as yt_error:
+            logging.warning("YouTube download failed, trying SoundCloud: %s", yt_error)
+
+        # Fallback: SoundCloud search (works from server IPs that YouTube blocks)
+        artists = self.data.get("artist") or []
+        query = f"{', '.join(artists)} {self.data['title']}".strip()
+        base_path = os.path.splitext(self.path)[0]
+        sc_opts = {
+            'format': 'bestaudio/best',
+            'outtmpl': base_path + '.%(ext)s',
+            'quiet': True,
+            'no_warnings': True,
+            'noplaylist': True,
+            'default_search': 'scsearch1',
+            'noprogress': True,
+            'postprocessors': [{
+                'key': 'FFmpegExtractAudio',
+                'preferredcodec': 'm4a',
+                'preferredquality': '192',
+            }],
+        }
+        with yt_dlp.YoutubeDL(sc_opts) as ydl:
+            download_func = partial(ydl.download, [f"scsearch1:{query}"])
             await loop.run_in_executor(None, download_func)
+        if not os.path.exists(self.path):
+            raise FileNotFoundError("SoundCloud fallback produced no file")
     
     @staticmethod
     def is_supported(url):
