@@ -250,20 +250,17 @@ class HandlersHelper:
     @staticmethod
     async def download_file(bot: Bot, file_id: str, user_id: int):
         file_info = await bot.get_file(file_id)
-        file_path = file_info.file_path
-        
+        remote_path = file_info.file_path or ""
         os.makedirs("user_files", exist_ok=True)
-        file_extension = 'dat'
-
+        extension = os.path.splitext(remote_path)[1].lower()
+        if not re.fullmatch(r"\.[a-z0-9]{1,8}", extension or ""):
+            extension = ".bin"
         hashed_file_id = hashlib.sha256(file_id.encode()).hexdigest()[:16]
-        file_name = f"{user_id}_{hashed_file_id}.{file_extension}"
-        save_path = os.path.join("user_files", file_name)
-        
-        await bot.download_file(file_path, save_path)
-        
+        save_path = os.path.join("user_files", f"{user_id}_{hashed_file_id}{extension}")
+        await bot.download_file(remote_path, save_path)
         return save_path
-    
-    
+
+
     @staticmethod
     async def add_song_in_db(db, song):
         stmt = insert(Music).values(
@@ -289,47 +286,66 @@ class HandlersHelper:
     @staticmethod
     async def recognize_file(path, db):
         found_song = await Song.recognize(path)
-        if not found_song['matches']:
+        if not isinstance(found_song, dict) or not found_song.get("matches"):
             return None
-            
-        full_name = f"{found_song['track']['title']} - {found_song['track']['subtitle']}"
-        song = await Song.get(full_name)
-        
+        track = found_song.get("track") or {}
+        title, artist = track.get("title"), track.get("subtitle")
+        if not title or not artist:
+            return None
+        song = await Song.get(f"{title} - {artist}")
+        if not song or not song.get("videoId"):
+            return None
         await HandlersHelper.add_song_in_db(db, song)
         return song["videoId"]
-        
+
 
     async def process_media(self, media):
         file_id = media.file_id
-        is_video = isinstance(media, Video) or isinstance(media, VideoNote)
-        
-        if is_video:
-            limit = config.DOWNLOAD_VIDEO_SIZE_IN_MB
-        else:
-            limit = config.DOWNLOAD_VOICE_SIZE_IN_MB
-            
-        if not limit:
+        is_video = isinstance(media, (Video, VideoNote))
+        limit = config.DOWNLOAD_VIDEO_SIZE_IN_MB if is_video else config.DOWNLOAD_VOICE_SIZE_IN_MB
+        file_size = getattr(media, "file_size", None)
+
+        # Telegram's hosted Bot API getFile download limit is 20 MB.
+        if limit <= 0:
             return await self.data.reply(self.bot_data.texts.not_supported)
-            
-        if media.file_size > limit * 1024 * 1024:
+        if file_size is not None and file_size > min(limit, 20) * 1024 * 1024:
             return await self.data.reply(self.bot_data.texts.big_file)
-        
+
         msg = await self.data.reply(self.bot_data.texts.getting_file)
-        file_path = await self.download_file(self.bot, file_id, self.data.from_user.id)
-        
-        if is_video:
+        downloaded_path = None
+        audio_path = None
+        try:
+            downloaded_path = await self.download_file(self.bot, file_id, self.data.from_user.id)
             await msg.edit_text(self.bot_data.texts.working_on_file)
-            file_path = await Song.extract_audio_from_video(file_path)
-        
-        await msg.edit_text(self.bot_data.texts.finding_music)
-        song_id = await self.recognize_file(file_path, self.db)
-        if not song_id:
-            return await msg.edit_text(self.bot_data.texts.not_found)
-        
-        await msg.delete()
-        await self.send_music_data(song_id)
-        
-    
+            if is_video:
+                audio_path = await Song.extract_audio_from_video(downloaded_path)
+                downloaded_path = None  # source is removed by extractor
+            else:
+                audio_path = await Song.convert_audio_to_mp3(downloaded_path)
+                downloaded_path = None  # source is removed by converter
+
+            await msg.edit_text(self.bot_data.texts.finding_music)
+            song_id = await self.recognize_file(audio_path, self.db)
+            audio_path = None  # Song.recognize removes the temporary audio file
+            if not song_id:
+                return await msg.edit_text(self.bot_data.texts.not_found)
+            await msg.delete()
+            await self.send_music_data(song_id)
+        except Exception:
+            logging.exception("Media recognition failed")
+            try:
+                await msg.edit_text(self.bot_data.texts.unable)
+            except Exception:
+                await self.data.reply(self.bot_data.texts.unable)
+        finally:
+            for path in (downloaded_path, audio_path):
+                if path and os.path.isfile(path):
+                    try:
+                        os.remove(path)
+                    except OSError:
+                        logging.exception("Could not remove temporary media file")
+
+
     @staticmethod
     async def process_query(query: InlineQuery, bot_data: BotData, db: AsyncSession):
         text = query.query.strip()

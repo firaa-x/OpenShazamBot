@@ -109,6 +109,27 @@ class Song:
         return temp_audio_path
     
     @staticmethod
+    async def convert_audio_to_mp3(audio_path, delete_source=True):
+        """Normalize Telegram voice/audio files before recognition."""
+        with tempfile.NamedTemporaryFile(suffix=".mp3", delete=False) as temp_audio:
+            output_path = temp_audio.name
+        try:
+            await asyncio.to_thread(
+                lambda: ffmpeg.input(audio_path)
+                .output(output_path, format="mp3", acodec="libmp3lame",
+                        audio_bitrate="128k", ac=1, ar="44100")
+                .run(overwrite_output=True, quiet=True)
+            )
+        except Exception:
+            if os.path.exists(output_path):
+                os.remove(output_path)
+            raise
+        finally:
+            if delete_source and os.path.exists(audio_path):
+                os.remove(audio_path)
+        return output_path
+
+    @staticmethod
     async def recognize(file_path, delete=True):
         shazam = Shazam()
         result = await shazam.recognize(file_path)

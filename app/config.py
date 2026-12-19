@@ -15,7 +15,7 @@ class Config:
 
     # File size limits (in MB) - set to 0 to disable
     DOWNLOAD_VIDEO_SIZE_IN_MB = 20  # Max 20MB
-    DOWNLOAD_VOICE_SIZE_IN_MB = 5
+    DOWNLOAD_VOICE_SIZE_IN_MB = 20
     DOWNLOAD_URL_SIZE_IN_MB = 40
 
     # Telegram API configurations
