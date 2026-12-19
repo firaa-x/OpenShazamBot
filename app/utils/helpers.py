@@ -172,8 +172,8 @@ class HandlersHelper:
     async def music_download(song):
         music_data = {
             "title": song.title,
-            "artist": [artist["name"] for artist in song.artists],
-            "album": song.album["name"],
+            "artist": [artist["name"] for artist in (song.artists or [])],
+            "album": (song.album or {}).get("name", ""),
             "photo": MusicHelper.photo_resize(song.photo, 200)
         }
         
